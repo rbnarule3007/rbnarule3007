@@ -1,7 +1,7 @@
 # 👋 Hello, I'm Raj Narule
 
 <div align="center">
-
+ 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=3B82F6&height=220&section=header&text=Raj%20Narule&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Associate%20Software%20Engineer%20%7C%20Full-Stack%20Java%20Developer&descAlignY=60&descAlign=50&descSize=20" width="100%"/>
 
 </div>
